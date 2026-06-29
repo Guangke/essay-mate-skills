@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code 本地状态（不应推到公开仓库）
+.claude/settings.local.json
+.claude/projects/
+.claude/transcripts/
+.claude/memory/
+
+# 临时文件
+*.tmp
+*.bak
+*~
+
+# 用户在本地用 skill 时生成的素材目录（避免污染仓库）
+essay-materials/
